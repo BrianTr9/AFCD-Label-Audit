@@ -1,0 +1,13 @@
+scheme,derivation,n,accuracy
+random,Borrowed,73,0.7671232876712328
+random,Analysed,1035,0.9143317230273752
+random,Imputed,27,0.8518518518518519
+random,Recipe,413,0.9467312348668281
+random,Estimated,9,1.0
+random,Label Data,10,0.9
+subcategory,Borrowed,73,0.4155251141552511
+subcategory,Analysed,1035,0.7533011272141706
+subcategory,Imputed,27,0.5432098765432098
+subcategory,Recipe,413,0.8200161420500404
+subcategory,Estimated,9,0.8518518518518519
+subcategory,Label Data,10,0.7
