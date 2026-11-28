@@ -2,7 +2,7 @@
 
 > **Automated Label Auditing & Selective Food-Group Suggestion for the Australian Food Composition Database (AFCD)**
 
-[![Tests](https://img.shields.io/badge/tests-71%20passed-success)](tests/)
+[![Tests](https://img.shields.io/badge/tests-87%20passed-success)](tests/)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.12-blue)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -89,7 +89,7 @@ afcd-audit train --target-accuracy 0.95
 #    (missing nutrients may be left blank), plus an optional "Food Name" column
 afcd-audit predict --input my_foods.csv --output suggestions.csv
 
-# 6. Run unit tests (71 passing tests on synthetic fixtures; no dataset required)
+# 6. Run unit tests (87 passing tests on synthetic fixtures; no dataset required)
 pytest
 ```
 
@@ -157,7 +157,7 @@ src/afcd_audit/
 ├── model_io.py    # Joblib serialization with provenance metadata and prediction logic
 └── plots.py       # Visualization routines for benchmark and calibration charts
 
-tests/             # 71 automated unit tests verifying pipeline integrity and math
+tests/             # 87 automated tests: pipeline integrity, metric maths, boundary and metamorphic checks
 reports/           # Generated benchmark metrics, figures, and review_queue.csv
 DATA.md            # Raw data source documentation, license terms, and provenance
 MODEL_CARD.md      # Intended use, limitations, calibration, and ethical considerations

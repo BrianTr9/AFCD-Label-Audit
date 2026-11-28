@@ -40,6 +40,7 @@ def suggest(artifact: dict, df: pd.DataFrame, top_k: int = 3) -> pd.DataFrame:
     X, _ = align_features(df, artifact["feature_names"])
     proba = artifact["pipeline"].predict_proba(X)
     classes = np.asarray(artifact["classes"])[artifact["pipeline"].classes_]
+    top_k = min(top_k, proba.shape[1])
     order = np.argsort(-proba, axis=1)[:, :top_k]
     out = pd.DataFrame(index=df.index)
     for r in range(top_k):
